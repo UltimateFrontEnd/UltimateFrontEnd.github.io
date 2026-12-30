@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ultimate Front End: every game you own, one front end</title>
+  <meta name="description" content="Ultimate Front End is a free, open-source game front end for Windows: PC stores, 64 systems of emulation, shaders, RetroAchievements, your backlog and your physical discs in one controller-first library.">
+  <meta name="theme-color" content="#0b0c12">
+  <link rel="icon" type="image/svg+xml" href="brand/ufe-icon-colour-on-dark.svg">
+  <link rel="alternate icon" type="image/png" href="brand/ufe-avatar.png">
+  <link rel="apple-touch-icon" href="brand/ufe-avatar.png">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the content</a>
+  <!--HEAD-->
+  <header class="site-head">
+    <div class="wrap site-head__row">
+      <a class="brand" href="index.html">
+        <img src="brand/ufe-logo-colour-on-dark.svg" width="68" height="44" alt="">
+        <span class="brand__name"><b>Ultimate Front End</b></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="android.html">Android</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="head-links">
+        <a class="round" href="https://github.com/UltimateFrontEnd" rel="noopener" aria-label="UFE on GitHub"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-github"/></svg></a>
+        <a class="round" href="https://ko-fi.com/ultimatefrontend" rel="noopener" aria-label="Support UFE on Ko-fi"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-cup"/></svg></a>
+        <a class="button button--small" href="download.html">Download</a>
+      </div>
+    </div>
+  </header>
+  <!--/HEAD-->
+
+  <main id="content" tabindex="-1">
+    <section class="hero">
+      <div class="wrap">
+        <a class="pill" href="download.html"><b>ALPHA 0.1</b> Coming soon for Windows</a>
+        <h1>Every game you own.<br><span class="grad">One front end.</span></h1>
+        <p class="lead">PC stores, 64 systems of emulation, your backlog and the discs on your shelf, in one library you can run from the couch with a controller.</p>
+        <div class="actions">
+          <a class="button button--big" href="download.html"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-download"/></svg>Windows alpha: coming soon</a>
+          <a class="button button--big button--quiet" href="features.html">See everything it does</a>
+        </div>
+        <p class="hero__fine"><b>Free forever</b> · Open source · No account · No telemetry</p>
+
+        <div class="stage" data-stage>
+          <div class="stage__tilt">
+            <div class="screen">
+              <div class="stage__set">
+                <img src="img/hero-1.jpg" width="1920" height="1080" alt="Ultimate Front End in Cinematic view: the chosen game's artwork fills the screen">
+                <img src="img/hero-2.jpg" width="1920" height="1080" alt="" loading="lazy">
+                <img src="img/hero-3.jpg" width="1920" height="1080" alt="" loading="lazy">
+                <img src="img/hero-4.jpg" width="1920" height="1080" alt="" loading="lazy">
+                <img src="img/hero-5.jpg" width="1920" height="1080" alt="" loading="lazy">
+              </div>
+            </div>
+          </div>
+          <div class="stage__bar" aria-label="Pictures of the program">
+            <button type="button" aria-pressed="true">Search</button>
+            <button type="button" aria-pressed="false">Cinematic</button>
+            <button type="button" aria-pressed="false">Grid</button>
+            <button type="button" aria-pressed="false">Physical media</button>
+            <button type="button" aria-pressed="false">Game page</button>
+          </div>
+        </div>
+      </div>
+      <div class="avenue" aria-hidden="true">
+        <svg viewBox="0 0 1600 300" preserveAspectRatio="none">
+          <polygon fill="#ffcd40" points="740,0 760,0 300,300 150,300"/>
+          <polygon fill="#fbb034" points="725,0 740,0 150,300 30,300"/>
+          <polygon fill="#f7941d" points="712,0 725,0 30,300 -90,300"/>
+          <polygon fill="#ff5a36" points="700,0 712,0 -90,300 -230,300"/>
+          <polygon fill="#e83a2c" points="690,0 700,0 -230,300 -380,300"/>
+          <polygon fill="#ffcd40" points="840,0 860,0 1450,300 1300,300"/>
+          <polygon fill="#fbb034" points="860,0 875,0 1570,300 1450,300"/>
+          <polygon fill="#f7941d" points="875,0 888,0 1690,300 1570,300"/>
+          <polygon fill="#ff5a36" points="888,0 900,0 1830,300 1690,300"/>
+          <polygon fill="#e83a2c" points="900,0 910,0 1980,300 1830,300"/>
+          <line class="dash" x1="800" y1="0" x2="800" y2="300" stroke="#f5f2ea" stroke-width="10" stroke-dasharray="40 24" opacity="0.85"/>
+        </svg>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Some of the 64 systems UFE knows">
+      <div class="ticker__row" aria-hidden="true">
+        <span>PlayStation</span><span>PlayStation 2</span><span>PlayStation 3</span><span>PSP</span><span>PS Vita</span><span>NES</span><span>Super Nintendo</span><span>Nintendo 64</span><span>GameCube</span><span>Wii</span><span>Wii U</span><span>Game Boy</span><span>Game Boy Advance</span><span>Nintendo DS</span><span>Nintendo 3DS</span><span>Genesis / Mega Drive</span><span>Saturn</span><span>Dreamcast</span><span>Xbox</span><span>Xbox 360</span><span>Neo Geo</span><span>PC Engine</span><span>Arcade</span><span>Amiga</span><span>DOS</span><span>ScummVM</span><span>Steam</span><span>GOG</span><span>Epic</span>
+        <span>PlayStation</span><span>PlayStation 2</span><span>PlayStation 3</span><span>PSP</span><span>PS Vita</span><span>NES</span><span>Super Nintendo</span><span>Nintendo 64</span><span>GameCube</span><span>Wii</span><span>Wii U</span><span>Game Boy</span><span>Game Boy Advance</span><span>Nintendo DS</span><span>Nintendo 3DS</span><span>Genesis / Mega Drive</span><span>Saturn</span><span>Dreamcast</span><span>Xbox</span><span>Xbox 360</span><span>Neo Geo</span><span>PC Engine</span><span>Arcade</span><span>Amiga</span><span>DOS</span><span>ScummVM</span><span>Steam</span><span>GOG</span><span>Epic</span>
+      </div>
+    </div>
+
+    <section class="band">
+      <div class="wrap">
+        <ul class="figures reveal">
+          <li><b class="grad">64</b><span>systems, each with its own theme</span></li>
+          <li><b class="grad">21</b><span>emulators installed for you, or bring your own</span></li>
+          <li><b class="grad">2,600+</b><span>slang shader presets, the ones RetroArch uses</span></li>
+          <li><b class="grad">6</b><span>ways to look at your library</span></li>
+          <li><b class="grad">0</b><span>accounts, ads or tracking</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band band--ink" id="library">
+      <div class="wrap split">
+        <div class="reveal">
+          <p class="eyebrow">Library</p>
+          <h2>Point it at the mess. Get a library.</h2>
+          <p class="lead">One folder with everything thrown in, or a tidy set per system: smart import works out what each file is and where it belongs.</p>
+          <ul class="points">
+            <li><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-import"/></svg><span><b>Steam, GOG, Epic, EA, Ubisoft and the Xbox app</b>Installed games come in without signing in to anything.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-folder"/></svg><span><b>ROMs, sorted by what they are</b>Not by what the folder happens to be called. Multi-disc games become one game; DLC and updates stay with theirs.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-library"/></svg><span><b>Coming from another front end?</b>ES-DE, RetroBat, Batocera and Pegasus libraries come over with the art they already have.</span></li>
+          </ul>
+        </div>
+        <figure class="screen reveal" style="--d:.12s">
+          <img src="img/shot-library.jpg" width="1920" height="1080" loading="lazy" alt="All games in Shelf view: cases from many systems standing on two shelves">
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" id="views">
+      <div class="wrap" data-switch>
+        <div class="band__head band__head--center reveal">
+          <p class="eyebrow">Six views</p>
+          <h2>Browse it the way you would the shelf.</h2>
+          <p class="lead">Same library, six looks. Switch with a button; every system remembers its own.</p>
+        </div>
+        <div class="tabs reveal" role="tablist" aria-label="Library views">
+          <button type="button" role="tab" aria-selected="true" data-say="Showcase: big covers in a row, one game in the spotlight.">Showcase</button>
+          <button type="button" role="tab" aria-selected="false" data-say="Grid: as many covers as the screen holds, with video and details beside them.">Grid</button>
+          <button type="button" role="tab" aria-selected="false" data-say="Shelf: the cases standing side by side, the way they do at home.">Shelf</button>
+          <button type="button" role="tab" aria-selected="false" data-say="Physical media: the cartridges and discs themselves.">Physical media</button>
+          <button type="button" role="tab" aria-selected="false" data-say="Cinematic: the chosen game's artwork fills the screen.">Cinematic</button>
+          <button type="button" role="tab" aria-selected="false" data-say="List: titles and details, dense and fast.">List</button>
+        </div>
+        <div class="screen screen--blue reveal">
+          <div class="switch__views">
+            <img class="is-on" src="img/view-showcase.jpg" width="1920" height="1080" loading="lazy" alt="Showcase view">
+            <img src="img/view-grid.jpg" width="1920" height="1080" loading="lazy" alt="Grid view">
+            <img src="img/view-shelf.jpg" width="1920" height="1080" loading="lazy" alt="Shelf view">
+            <img src="img/view-physical.jpg" width="1920" height="1080" loading="lazy" alt="Physical media view">
+            <img src="img/view-cinematic.jpg" width="1920" height="1080" loading="lazy" alt="Cinematic view">
+            <img src="img/view-list.jpg" width="1920" height="1080" loading="lazy" alt="List view">
+          </div>
+        </div>
+        <p class="switch__say" aria-live="polite">Showcase: big covers in a row, one game in the spotlight.</p>
+      </div>
+    </section>
+
+    <section class="band band--ink" id="shaders">
+      <div class="wrap" data-compare>
+        <div class="band__head band__head--center reveal">
+          <p class="eyebrow">Shaders</p>
+          <h2>CRT-Royale on everything. <span class="grad">No per-emulator setup.</span></h2>
+          <p class="lead">UFE has its own shader engine and it runs slang presets, the same ones RetroArch uses. Pick one for a system or a single game and it sits on top of whatever emulator is running, standalone ones included.</p>
+        </div>
+        <div class="screen reveal">
+          <div class="compare">
+            <img src="img/fx-raw.jpg" width="2560" height="1440" loading="lazy" alt="A pixel-art street scene with raw, sharp pixels">
+            <img class="compare__after" src="img/fx-crt-royale.jpg" width="2560" height="1440" loading="lazy" alt="The same scene through a CRT shader: scanlines, phosphor mask and glow">
+            <div class="compare__line"></div>
+            <span class="compare__tag compare__tag--l">Raw pixels</span>
+            <span class="compare__tag compare__tag--r">crt-royale</span>
+            <input type="range" min="0" max="100" value="50" step="0.1" aria-label="Move the line between raw pixels and the shader">
+          </div>
+        </div>
+        <div class="presets reveal" aria-label="Shader shown on the right">
+          <button type="button" aria-pressed="true" data-src="img/fx-crt-royale.jpg">crt-royale</button>
+          <button type="button" aria-pressed="false" data-src="img/fx-crt-guest-advanced.jpg">crt-guest-advanced</button>
+          <button type="button" aria-pressed="false" data-src="img/fx-crt-geom.jpg">crt-geom</button>
+          <button type="button" aria-pressed="false" data-src="img/fx-crt-lottes.jpg">crt-lottes</button>
+          <button type="button" aria-pressed="false" data-src="img/fx-lcd-grid-v2.jpg">lcd-grid-v2</button>
+        </div>
+        <p class="cap reveal" style="text-align:center;max-width:none"><b>Rendered by UFE's shader engine</b>, default settings. The scene is our own pixel art, not a game.</p>
+
+        <div class="split split--flip" style="margin-top:clamp(3rem,6vw,6rem)">
+          <div class="reveal">
+            <h3 style="font-size:clamp(1.5rem,1.2rem + 1.2vw,2.2rem)">And frame generation on top, if you own Lossless Scaling.</h3>
+            <p>Shaders and frame generation normally fight each other. UFE lines them up: 2x, 3x or 4x is one Play setting, per system or per game, and you can change both from the in-game menu while you watch.</p>
+          </div>
+          <figure class="fg reveal" id="fg" style="--d:.12s" data-fg="4">
+            <div class="fg__pick" role="group" aria-label="Frame generation">
+              <button type="button" aria-pressed="false" data-x="2">2x</button><button type="button" aria-pressed="false" data-x="3">3x</button><button type="button" aria-pressed="true" data-x="4">4x</button>
+            </div>
+            <div class="fg__lane">
+              <p><b>The game</b><span>30 fps</span></p>
+              <div class="fg__track"><span class="fg__ship fg__ship--raw"><svg viewBox="0 0 16 10" aria-hidden="true" shape-rendering="crispEdges"><path fill="#ff5a36" d="M0 3h2v1H0zM0 6h2v1H0zM1 4h2v2H1z"/><path fill="#ffcd40" d="M2 4h2v2H2z"/><path fill="#c9cfe0" d="M4 3h6v4H4zM10 4h3v2h-3zM5 2h3v1H5zM5 7h3v1H5z"/><path fill="#f5f2ea" d="M13 4h2v2h-2zM6 1h1v1H6zM6 8h1v1H6z"/><path fill="#6aa8ff" d="M8 4h2v2H8z"/><path fill="#7d8498" d="M4 6h6v1H4z"/></svg></span></div>
+            </div>
+            <div class="fg__lane fg__lane--on">
+              <p><b>With frame generation</b><span data-fg-fps>120 fps</span></p>
+              <div class="fg__track"><span class="fg__ship fg__ship--gen"><svg viewBox="0 0 16 10" aria-hidden="true" shape-rendering="crispEdges"><path fill="#ff5a36" d="M0 3h2v1H0zM0 6h2v1H0zM1 4h2v2H1z"/><path fill="#ffcd40" d="M2 4h2v2H2z"/><path fill="#c9cfe0" d="M4 3h6v4H4zM10 4h3v2h-3zM5 2h3v1H5zM5 7h3v1H5z"/><path fill="#f5f2ea" d="M13 4h2v2h-2zM6 1h1v1H6zM6 8h1v1H6z"/><path fill="#6aa8ff" d="M8 4h2v2H8z"/><path fill="#7d8498" d="M4 6h6v1H4z"/></svg></span></div>
+            </div>
+            <div class="fg__strip" aria-hidden="true"><i class="real"></i><i></i><i></i><i></i><i class="real"></i><i></i><i></i><i></i><i class="real"></i><i></i><i></i><i></i><i class="real"></i><i></i><i></i><i></i></div>
+            <p class="fg__key" aria-hidden="true"><span><i class="real"></i>Frame from the game</span><span><i></i>Frame added in between</span></p>
+            <figcaption class="cap"><b>Illustration</b>, slowed down so the difference is easy to see. Not a capture.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="emulators">
+      <div class="wrap split">
+        <div class="reveal">
+          <p class="eyebrow">Emulation</p>
+          <h2>From a folder of ROMs to playing, without leaving the app.</h2>
+          <ol class="steps">
+            <li><span><b>Add your games</b>Smart import finds the systems. You never tell it which is which.</span></li>
+            <li><span><b>Get the emulators</b>One press downloads the right ones from their official releases. Already have them? Point at the folder and UFE uses yours.</span></li>
+            <li><span><b>Check the BIOS list</b>UFE tells you which files a system needs and verifies the ones you provide. It never supplies them.</span></li>
+          </ol>
+        </div>
+        <figure class="screen reveal" style="--d:.12s">
+          <img src="img/shot-systems.jpg" width="1920" height="1080" loading="lazy" alt="Settings, Systems: a card for each system with its number of games and Ready to play">
+        </figure>
+      </div>
+    </section>
+
+    <section class="band band--ink" id="art">
+      <div class="wrap">
+        <div class="band__head reveal">
+          <p class="eyebrow">Scraping</p>
+          <h2>Box art, logos, video and metadata. <span class="grad">It just starts.</span></h2>
+          <p class="lead">Scraping begins the moment your games are in. Five sources work together, and you choose which one serves what: per kind of art, per system.</p>
+          <ul class="chips">
+            <li>IGDB</li><li>ScreenScraper</li><li>SteamGridDB</li><li>TheGamesDB</li><li>libretro thumbnails</li>
+          </ul>
+        </div>
+        <div class="duo duo--wide">
+          <figure class="screen reveal"><img src="img/shot-game.jpg" width="1920" height="1080" loading="lazy" alt="A game&#39;s Info and media tab: its artwork and video"></figure>
+          <figure class="screen reveal" style="--d:.12s"><img src="img/shot-scraping.jpg" width="1920" height="1080" loading="lazy" alt="Sources and fetching: a source for each kind of art, and scraping in progress"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="themes">
+      <div class="wrap">
+        <div class="band__head reveal">
+          <p class="eyebrow">Themes</p>
+          <h2>Every system gets its own room.</h2>
+          <p class="lead">Open a system and the whole interface changes with it: colours, shapes, materials, lettering, movement. 64 themes, none of them a copy of anyone's console menu.</p>
+        </div>
+      </div>
+      <div class="strip reveal" tabindex="0" aria-label="Platform themes; scroll sideways">
+        <figure class="screen"><img src="img/theme-1.jpg" width="1920" height="1080" loading="lazy" alt="The PlayStation Portable theme in Showcase view"><figcaption>PlayStation Portable</figcaption></figure>
+        <figure class="screen"><img src="img/theme-2.jpg" width="1920" height="1080" loading="lazy" alt="The Genesis / Mega Drive theme in Grid view"><figcaption>Genesis / Mega Drive</figcaption></figure>
+        <figure class="screen"><img src="img/theme-3.jpg" width="1920" height="1080" loading="lazy" alt="The Game Boy Advance theme in Shelf view"><figcaption>Game Boy Advance</figcaption></figure>
+        <figure class="screen"><img src="img/theme-4.jpg" width="1920" height="1080" loading="lazy" alt="The Dreamcast theme in Showcase view"><figcaption>Dreamcast</figcaption></figure>
+        <figure class="screen"><img src="img/theme-5.jpg" width="1920" height="1080" loading="lazy" alt="The GameCube theme in Cinematic view"><figcaption>GameCube</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="band band--ink" id="shelf">
+      <div class="wrap">
+        <div class="band__head reveal">
+          <p class="eyebrow">Backlog and discs</p>
+          <h2>Know what you played. Play what you own.</h2>
+          <p class="lead">Nine backlog statuses, play time UFE tracks itself, streaks and milestones. And when you put a real disc in the drive, UFE knows what it is and starts it.</p>
+        </div>
+        <div class="duo">
+          <figure class="reveal"><div class="screen"><img src="img/shot-statistics-days.jpg" width="1920" height="1080" loading="lazy" alt="The Statistics page: streaks, a calendar of play days and the top five games of the month"></div><figcaption class="cap"><b>Statistics</b> · week, month, year or all time. Demo library.</figcaption></figure>
+          <figure class="reveal" style="--d:.12s"><div class="screen"><img src="img/shot-disc.jpg" width="1920" height="1080" loading="lazy" alt="A PlayStation 2 disc has gone into the drive: UFE shows the spinning disc and offers to play it"></div><figcaption class="cap"><b>Discs</b> · PlayStation and PlayStation 2, and six more systems through their emulators</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="everything">
+      <div class="wrap">
+        <div class="band__head band__head--center reveal">
+          <p class="eyebrow">Everything in the box</p>
+          <h2>All of it is in the free download.</h2>
+          <p class="lead">No tiers, no pro version, nothing held back for supporters.</p>
+        </div>
+        <div class="box">
+          <article class="card card--w5 reveal">
+            <div class="card__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-library"/></svg></div>
+            <h3>Library</h3>
+            <ul>
+              <li><b>Smart ROM import</b> that reads the files, not the folder names</li>
+              <li><b>Six PC stores</b> and any other PC game, a whole folder at a time</li>
+              <li><b>One entry per game</b>: every copy, disc and region under it</li>
+              <li><b>Collections</b>: hand-picked, rule-based and ready-made</li>
+              <li><b>Imports</b> from ES-DE, RetroBat, Batocera and Pegasus</li>
+            </ul>
+          </article>
+          <article class="card card--w3 card--num reveal" style="--d:.06s"><b class="grad">64</b><span>systems, from the Atari 2600 to the PlayStation 3</span></article>
+          <article class="card reveal" style="--d:.12s">
+            <div class="card__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-chip"/></svg></div>
+            <h3>Emulators</h3>
+            <ul>
+              <li><b>21 emulators</b> downloaded and updated in the app</li>
+              <li><b>55 RetroArch cores</b> on offer</li>
+              <li><b>Your own installs</b> found and used</li>
+              <li><b>BIOS checklist</b> per system</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-scanlines"/></svg></div>
+            <h3>Picture</h3>
+            <ul>
+              <li><b>Slang shaders</b> over any emulator</li>
+              <li><b>Favourites</b> and per-game presets</li>
+              <li><b>Frame generation</b> 2x, 3x, 4x with your Lossless Scaling</li>
+              <li><b>Resolution, aspect ratio, VSync, NTSC / PAL</b></li>
+            </ul>
+          </article>
+          <article class="card reveal" style="--d:.06s">
+            <div class="card__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-menu"/></svg></div>
+            <h3>In-game menu</h3>
+            <ul>
+              <li><b>L3 + R3</b> by default; pick your own combo</li>
+              <li><b>Save state, load state, fast forward</b></li>
+              <li><b>Change shaders and frame generation</b> mid-game</li>
+              <li><b>Quit game</b>, straight back to the library</li>
+            </ul>
+          </article>
+          <article class="card reveal" style="--d:.12s">
+            <div class="card__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-art"/></svg></div>
+            <h3>Art and metadata</h3>
+            <ul>
+              <li><b>Five sources</b>, chosen per kind of art</li>
+              <li><b>Box art, logos, backgrounds, video</b></li>
+              <li><b>Disc and cartridge art</b> for Physical media view</li>
+              <li><b>Official titles</b> after a match</li>
+            </ul>
+          </article>
+
+          <article class="card card--w3 card--num reveal"><b class="grad">35</b><span>systems with RetroAchievements</span></article>
+          <article class="card card--w5 reveal" style="--d:.06s">
+            <div class="card__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-list"/></svg></div>
+            <h3>Backlog</h3>
+            <ul>
+              <li><b>Nine statuses</b>, from Wishlist and Up next to Completed and Retired</li>
+              <li><b>Statistics</b>: play time, streaks, top five, systems, genres, decades</li>
+              <li><b>Continue where you left off</b>, and an optional "Where was I?" note</li>
+              <li><b>Pick one for me</b>, for the nights you cannot decide</li>
+            </ul>
+          </article>
+          <article class="card reveal" style="--d:.12s">
+            <div class="card__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-disc"/></svg></div>
+            <h3>Physical</h3>
+            <ul>
+              <li><b>Discs from the drive</b>, recognised and started</li>
+              <li><b>Physical media view</b> for every system</li>
+              <li><b>Launch animation</b>: the disc or cartridge goes in</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-pad"/></svg></div>
+            <h3>Controller first</h3>
+            <ul>
+              <li><b>Everything</b> works from a controller</li>
+              <li><b>Button prompts</b> that match your pad</li>
+              <li><b>Desktop and fullscreen</b> are one app</li>
+            </ul>
+          </article>
+          <article class="card reveal" style="--d:.06s">
+            <div class="card__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-handheld"/></svg></div>
+            <h3>Handheld mode</h3>
+            <ul>
+              <li><b>Touch</b> and bigger targets</li>
+              <li><b>Larger text</b> option</li>
+              <li><b>Battery saver</b>: less motion, no previews</li>
+            </ul>
+          </article>
+          <article class="card reveal" style="--d:.12s">
+            <div class="card__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-spark"/></svg></div>
+            <h3>The small things</h3>
+            <ul>
+              <li><b>Cheats</b> in RetroArch, DuckStation, PCSX2 and Dolphin</li>
+              <li><b>A quiet bell</b> instead of pop-ups</li>
+              <li><b>Sound sets and your own music</b>, off until you want them</li>
+            </ul>
+          </article>
+        </div>
+        <p class="reveal" style="text-align:center;margin:2.5rem auto 0"><a class="button button--quiet" href="features.html">Read about each feature <svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-arrow"/></svg></a></p>
+      </div>
+    </section>
+
+    <section class="band band--ink" id="free">
+      <div class="wrap">
+        <div class="band__head reveal">
+          <p class="eyebrow">The deal</p>
+          <h2>Made by one gamer. <span class="grad">Shared with everyone.</span></h2>
+          <p class="lead">Playnite, LaunchBox, ES-DE and the others each got something right. UFE is the front end I wanted for my own setup, and it is yours too.</p>
+        </div>
+        <div class="promise">
+          <div class="reveal"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-gift"/></svg><h3>Free, always and forever</h3><p>No paid version, no perks, nothing locked. If you want to chip in there is a <a href="https://ko-fi.com/ultimatefrontend" rel="noopener">Ko-fi</a>, and that is all it is.</p></div>
+          <div class="reveal" style="--d:.08s"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-code"/></svg><h3>Open source</h3><p>Fork it, build on it, make your own thing. The code goes on <a href="https://github.com/UltimateFrontEnd" rel="noopener">GitHub</a> with the first release.</p></div>
+          <div class="reveal" style="--d:.16s"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-lock"/></svg><h3>Yours stays yours</h3><p>No account, no telemetry. UFE never deletes a ROM, never ships a BIOS and never touches your saves.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap">
+        <h2 class="reveal">Your games are waiting.</h2>
+        <p class="lead reveal">Alpha 0.1 for Windows 10 and 11 is coming soon. Android is in development.</p>
+        <div class="actions reveal">
+          <a class="button button--big" href="download.html"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-download"/></svg>Windows alpha: coming soon</a>
+          <a class="button button--big button--quiet" href="android.html">About the Android version</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--FOOT-->
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot">
+        <div class="foot__brand">
+          <img src="brand/ufe-logo-colour-on-dark.svg" width="126" height="82" alt="UFE">
+          <p class="free">Free. Always and forever.</p>
+          <p>Ultimate Front End: one gamer building the front end he wanted, and sharing it.</p>
+        </div>
+        <nav aria-label="Product">
+          <h2>Product</h2>
+          <ul>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="download.html">Download</a></li>
+            <li><a href="android.html">Android</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Project">
+          <h2>Project</h2>
+          <ul>
+            <li><a href="https://github.com/UltimateFrontEnd" rel="noopener"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-github"/></svg>GitHub</a></li>
+            <li><a href="https://ko-fi.com/ultimatefrontend" rel="noopener"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-cup"/></svg>Ko-fi</a></li>
+            <li><a href="mailto:theultimatefrontend@gmail.com"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-mail"/></svg>theultimatefrontend@gmail.com</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Legal">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="terms.html">Terms of Use</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="foot__end">
+        <p>&copy; 2026 Ultimate Front End.</p>
+        <p>Not affiliated with any console maker, store or emulator project. All trademarks belong to their owners.</p>
+      </div>
+    </div>
+  </footer>
+  <!--/FOOT-->
+</body>
+</html>

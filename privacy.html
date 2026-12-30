@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy of Ultimate Front End</title>
+  <meta name="description" content="The Privacy Policy of Ultimate Front End, as shown inside the app.">
+  <meta name="theme-color" content="#15161a">
+  <link rel="icon" type="image/svg+xml" href="brand/ufe-icon-colour-on-dark.svg">
+  <link rel="alternate icon" type="image/png" href="brand/ufe-avatar.png">
+  <link rel="apple-touch-icon" href="brand/ufe-avatar.png">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the content</a>
+  <!--HEAD-->
+  <header class="site-head">
+    <div class="wrap site-head__row">
+      <a class="brand" href="index.html">
+        <img src="brand/ufe-logo-colour-on-dark.svg" width="68" height="44" alt="">
+        <span class="brand__name"><b>Ultimate Front End</b></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="android.html">Android</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="head-links">
+        <a class="round" href="https://github.com/UltimateFrontEnd" rel="noopener" aria-label="UFE on GitHub"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-github"/></svg></a>
+        <a class="round" href="https://ko-fi.com/ultimatefrontend" rel="noopener" aria-label="Support UFE on Ko-fi"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-cup"/></svg></a>
+        <a class="button button--small" href="download.html">Download</a>
+      </div>
+    </div>
+  </header>
+  <!--/HEAD-->
+  <main id="content" tabindex="-1">
+    <div class="page-head"><div class="wrap"><h1>Privacy Policy</h1><p>This is the privacy policy shown inside Ultimate Front End.</p></div></div>
+    <div class="wrap page prose">
+      <div class="note"><p>This website uses no cookies, analytics or trackers.</p></div>
+      <!-- Copied word for word from src/Ufe.App/Legal/PRIVACY.md. Change that file first, then this page. -->
+      <p>Last updated: 29 December 2026</p>
+      <p>This Privacy Policy explains what Ultimate Front End ("UFE") keeps on your computer, and what it sends over the internet, to whom and when. In this policy, "we" means the developer and publisher of Ultimate Front End (ultimatefrontend.com).</p>
+      <h2>1. In short</h2>
+      <ul>
+        <li><strong>We do not collect your data.</strong> UFE has no account of its own, no telemetry, no analytics, no advertising and no automatic crash reports. Nothing about you or your library is sent to us. The only service we operate, the IGDB relay, passes the titles of games being looked up on to IGDB and does not store them; it may keep IGDB's answer for up to an hour (section 4).</li>
+        <li><strong>Your data stays on your computer.</strong> Your library, settings, play time and backlog statuses are kept in UFE's data folder on your PC.</li>
+        <li><strong>UFE goes online only for the features listed in section 4</strong>, and sends each service only what that feature needs. Each of those services sees your internet (IP) address and applies its own privacy policy.</li>
+      </ul>
+      <h2>2. What is kept on your computer</h2>
+      <p>In UFE's data folder (by default <code>%LOCALAPPDATA%\UltimateFrontEnd</code>):</p>
+      <ul>
+        <li>your library: game titles, the paths, sizes and checksums of your game files, platforms, backlog statuses and their history, favourites, your wishlist, changes you made to game details, play sessions and play time;</li>
+        <li>your settings, including the folders you added;</li>
+        <li>pictures, videos and game details downloaded from the sources you use;</li>
+        <li>the emulators, cheat files and lists UFE downloaded, copies of emulator files from before UFE changed or updated them, the working files of the built-in browser that draws UFE's screens, and the encrypted sign-in file described in section 3 if Windows Credential Manager could not be used;</li>
+        <li>log files of what the app did, including file paths and game names, and backups of the library taken before an update of its database.</li>
+      </ul>
+      <p>UFE's shader engine keeps shaders it has prepared in a folder of its own, <code>%LOCALAPPDATA%\librashader</code>. While a game runs with one of UFE's shaders, it reads the picture of the game's window to draw the shader over it; that picture is not saved or sent.</p>
+      <p>To find your games and programs, UFE reads:</p>
+      <ul>
+        <li>the folders you add, and the discs you put in your drives;</li>
+        <li>the local files of the stores you turn on (Steam, GOG, Epic, EA, Ubisoft), and the Windows registry entries that say where those programs are installed;</li>
+        <li>RecompLauncher's own lists of its games, if it is on this PC, even while it is not turned on in UFE;</li>
+        <li>when the Xbox app store is turned on, the <code>.GamingRoot</code> file at the top of each fixed drive and the games folder it names;</li>
+        <li>Steam's record of installed apps, to find Lossless Scaling;</li>
+        <li>the settings and data folders of the emulators you set up, and the folders you choose when looking for BIOS files.</li>
+      </ul>
+      <p>It does not scan your whole computer. Reading these files sends nothing anywhere.</p>
+      <h2>3. Sign-in details</h2>
+      <p>Sign-in details you enter (for ScreenScraper, SteamGridDB or RetroAchievements, and your own IGDB keys if you add them) are kept in <strong>Windows Credential Manager</strong>, under entries whose names start with <code>UltimateFrontEnd/</code>. If Windows refuses to store them there, UFE keeps them in a file in its data folder that Windows encrypts for your Windows account only. They are sent only to the service they belong to and are never written to logs.</p>
+      <p>If you choose "Sign in once, in UFE" for RetroAchievements, your password is sent once to RetroAchievements and is not kept. RetroAchievements answers with a sign-in key for emulators; UFE keeps that key and your user name in Windows Credential Manager and hands them only to the emulators you tick:</p>
+      <ul>
+        <li><strong>Dolphin and Flycast:</strong> on the command line, for that start only. No file of theirs is changed.</li>
+        <li><strong>RetroArch:</strong> in a small file in UFE's data folder (<code>emulator-options\retroarch-achievements.cfg</code>), for that start only; it is removed when the game ends. While it is on, RetroArch does not save its settings on exit.</li>
+        <li><strong>PCSX2 and PPSSPP:</strong> written into their own settings (PCSX2: <code>inis\PCSX2.ini</code>, which PCSX2 may move to <code>inis\secrets.ini</code>; PPSSPP: <code>ppsspp.ini</code> and <code>ppsspp_retroachievements.dat</code>). <strong>These emulators keep it as readable text.</strong> UFE copies each file into its <code>backups\achievements</code> folder before its first change, writes only while the emulator is not running, and remembers what it wrote as checksums, not the key itself.</li>
+        <li><strong>DuckStation:</strong> never written; you sign in inside DuckStation.</li>
+      </ul>
+      <p>An emulator you signed in to yourself is left alone unless you tick "replace". Unticking an emulator or signing out removes what UFE wrote, where it is still unchanged, and puts back the earlier settings. A sign-in key that was there before is not put back (sign in inside the emulator again), although the copy in <code>backups\achievements</code> still holds it. With "I sign in inside each emulator myself", UFE changes nothing in emulators. Launch lines in the logs show <code>[hidden]</code> in place of the key.</p>
+      <h2>4. When UFE goes online</h2>
+      <p>UFE only asks for <code>https://</code> addresses. Where a service asks for it, UFE names itself ("UltimateFrontEnd", sometimes with a version number) and sends nothing about you. Each service below sees your internet (IP) address and the time of the request, and handles them under its own privacy policy.</p>
+      <p><strong>Some requests happen by themselves:</strong></p>
+      <ul>
+        <li><strong>Automatic scraping is on when UFE is first installed.</strong> When the app starts, whenever games are added, and after you sign in to a source, it fetches missing covers from libretro thumbnails (no account needed) and game details, artwork and videos from the sources you can use. You can turn this off (see section 6).</li>
+        <li>At start, when its copy is a week old, UFE fetches libretro's list of known BIOS and firmware files.</li>
+        <li>With a RetroAchievements key saved, UFE reads your game lists and progress about 30 seconds after start, after every import and after every game you play.</li>
+        <li>Opening a system's emulator step or an emulator's card asks GitHub or the emulator's official site for its latest release.</li>
+        <li>Opening the Physical media view fetches the cartridge and disc pictures still missing there from ScreenScraper, and opening Cinematic view the missing game logos from SteamGridDB, each once you have signed in there. With automatic scraping turned off, UFE asks you first.</li>
+        <li>For libretro thumbnails, UFE asks its server about once a week for each system's list of picture names (GitHub if that server has no list).</li>
+        <li>When you put in a game disc that is not in your library yet, UFE looks it up by its title and system with the sources you can use for that system, to show its pictures. When a disc game in your library has no picture of its disc, UFE asks ScreenScraper for one, and SteamGridDB for the game's logo, once you have signed in there. This is on when UFE is first installed; "Play discs from your PC's drive" on a disc system's page in Settings turns it off. The disc is only read, never copied, and nothing on it is sent.</li>
+        <li><strong>Looking for a new version of UFE.</strong> Only in copies of UFE that can do this; they show "New versions of UFE" under Notifications in Settings › Look &amp; feel › Display. Such a copy asks our website (ultimatefrontend.com) for one small file that names the newest version: when UFE starts, and at most once a day. Nothing but the request itself is sent: no account, identifier, version number or anything about you, your computer or your games. The company that hosts our website sees your internet address, as with any web page. It is on when UFE is first installed; unticking "New versions of UFE" there stops it. UFE never downloads or installs a new version by itself.</li>
+      </ul>
+      <p>Everything else below happens only when you use the feature.</p>
+      <ul>
+        <li><strong>IGDB, through the relay.</strong> When you fetch game information (IGDB is the first source where your copy can reach it), or after an import. The relay is a small service operated by the developer of UFE on Cloudflare, which passes the questions on to IGDB (api.igdb.com). It receives the titles of your games and IGDB's numbers for the games and their systems, with UFE's name and version only: no account, key, library or other identifier of yours. The relay itself writes no log and stores no personal data. To limit each computer, it counts requests over one minute under a scrambled form of the internet address that cannot be turned back. When it runs on its own web address, it keeps IGDB's answers in Cloudflare's cache for up to an hour. Cloudflare, which hosts it, sees your internet address like any web host and handles it under its own privacy policy.</li>
+        <li><strong>IGDB with your own keys.</strong> Only in copies of UFE built without the relay (Settings › Game information › Sign-ins › "Use your own IGDB key"), or if keys were saved there earlier: UFE then uses them in place of the relay. Twitch (id.twitch.tv) receives your keys to sign in, and IGDB (api.igdb.com) receives the titles of your games.</li>
+        <li><strong>IGDB's pictures.</strong> When IGDB found a game, its picture server (images.igdb.com) receives requests for that game's cover and background.</li>
+        <li><strong>TheGamesDB.</strong> For systems where it is the chosen source, or where the sources before it cannot be used (at start with automatic scraping, after an import, or when you scrape). It is never asked about single games that other sources did not find. TheGamesDB (api.thegamesdb.net, cdn.thegamesdb.net) receives this copy of UFE's own key (no account of yours) and the titles and systems of your games.</li>
+        <li><strong>ScreenScraper.</strong> When you fetch with ScreenScraper, or after an import once you have signed in: ScreenScraper (api.screenscraper.fr and its media servers on screenscraper.fr) receives your ScreenScraper account, the software's developer identity, the system, and for each game file its <strong>name, size and checksums (CRC32, MD5, SHA-1)</strong>; titles when searching.</li>
+        <li><strong>SteamGridDB.</strong> When you fetch with SteamGridDB, or after an import once you have entered a key: SteamGridDB (steamgriddb.com, and Amazon's s3.amazonaws.com for some pictures) receives your own key, game titles and the store ids of Steam, Epic, EA and Ubisoft games.</li>
+        <li><strong>RetroAchievements.</strong> When you sign in, and then by itself as described above: RetroAchievements (retroachievements.org, media.retroachievements.org) receives your user name, your password once (with "Sign in once, in UFE") or your own web API key, and requests for game lists, your progress, points and profile, recent unlocks and badge pictures. <strong>Your game files are compared on your computer and never sent.</strong></li>
+        <li><strong>libretro thumbnails.</strong> With automatic scraping, or when you fetch covers: thumbnails.libretro.com is asked for each system's list of picture names, or GitHub (api.github.com) if it has none, then raw.githubusercontent.com for the pictures matching your games' names (box art and screenshots).</li>
+        <li><strong>System logos.</strong> When you download the logo pack, or one system's logo: Wikimedia Commons receives requests for the logos. The pack is the same for everyone (the systems UFE supports that have a logo, plus the stores and Windows), so it shows nothing about your library.</li>
+        <li><strong>Emulators and add-ons.</strong> When you open an emulator's setup, or check, download or update emulators, RetroArch cores or the shader pack for RetroArch or UFE's own shader engine: GitHub (api.github.com, github.com, raw.githubusercontent.com and GitHub's download servers), buildbot.libretro.com and each emulator's official site receive requests for release lists and files.</li>
+        <li><strong>Cheats.</strong> When you click "Download cheats for this game": for games played in RetroArch, GitHub (api.github.com, raw.githubusercontent.com) receives a request for libretro-database's list of cheat files for the game's system, then for the files named after the game; for PlayStation 2 games played in PCSX2, GitHub receives a request for the list of files of the pcsx2_cheats_collection project, then for the one file of that game, found by its CRC and serial; for GameCube and Wii games played in Dolphin, RiiConnect24 (codes.rc24.xyz) receives one request for that game's code list, named by the game's six-letter id.</li>
+        <li><strong>BIOS and firmware list.</strong> Fetched by itself once a week, as described above: GitHub (raw.githubusercontent.com) receives a request for libretro's list of known files. <strong>Your files are checked on your computer and never sent.</strong></li>
+        <li><strong>Links.</strong> When you open a link, your web browser opens the page and sends what your browser normally sends.</li>
+      </ul>
+      <p>UFE's screens are drawn by Microsoft Edge WebView2. UFE lets it load nothing from the internet; Microsoft's own updates and diagnostic data for WebView2 follow your Windows settings and Microsoft's privacy statement.</p>
+      <p>Programs UFE starts (emulators, stores, launchers) are separate programs with their own behaviour and privacy policies.</p>
+      <h2>5. Files UFE writes into other programs</h2>
+      <p>If you turn on "Frame generation", UFE adds its own entries, with the path of the emulator or game, to the settings file of the Lossless Scaling you installed (<code>%LOCALAPPDATA%\Lossless Scaling\Settings.xml</code>). It keeps one copy of that file from before its first change beside it and does not change your own entries. These entries stay when UFE's data is removed.</p>
+      <p>If you choose a Graphics setting for a DuckStation, Azahar or PCSX2 2.8 game, or switch on a cheat for a DuckStation, PCSX2 2.8 or Dolphin game, UFE writes your choice into that emulator's own settings file for the game (in its <code>gamesettings</code>, <code>config\custom</code> or <code>User\GameSettings</code> folder), creating the file if needed. In an existing file it changes only its own lines and keeps the rest, after saving one copy of the file in UFE's data folder (<code>emulator-options\backups</code>). Going back to Default takes out only UFE's lines; a file UFE did not create is never deleted.</p>
+      <p>For a PCSX2 game whose cheats come from a file UFE keeps, UFE also puts a small cheat file with the codes of the cheats you switched on into PCSX2's <code>cheats</code> folder, only when the game has no cheat file there, and removes it again while it is unchanged. For other emulators these settings and cheats are passed for one start only, sometimes in a small file in UFE's data folder. Which cheats you switched on is kept in UFE's library; your own cheat files are only read.</p>
+      <p>Also at your request:</p>
+      <ul>
+        <li>a BIOS or firmware file you provide is copied into the emulator's folder; a file already there is kept beside it with <code>.before-ufe</code> added to its name;</li>
+        <li>xemu's and ares's settings are pointed at that file, after one <code>.before-ufe</code> copy of their settings file is made;</li>
+        <li>RetroArch cores and shaders go into RetroArch's own folders (the shader pack for UFE's own shader engine stays in UFE's data folder);</li>
+        <li>updating an emulator replaces its files where it is installed; the replaced files are kept in UFE's backups folder.</li>
+      </ul>
+      <h2>6. Your choices</h2>
+      <ul>
+        <li>Automatic scraping can be turned off: Settings › Game information › Sources &amp; fetching, "Scrape missing data automatically". What is scraped, and from where, can be chosen there too, each kind with its own switch. This option does not stop the weekly BIOS list or RetroAchievements' updates.</li>
+        <li>ScreenScraper, SteamGridDB and RetroAchievements are never contacted until you enter your own sign-in or key.</li>
+        <li>IGDB lookups go through the developer's relay (see section 4). Only in copies built without the relay, or if your own IGDB keys were saved earlier, is IGDB contacted directly with those keys. If neither is available, IGDB is not contacted.</li>
+        <li>TheGamesDB is contacted only to fetch game information, and only in copies of UFE that include access to it.</li>
+        <li>Where your copy of UFE looks for new versions of itself, "New versions of UFE" under Notifications in Settings › Look &amp; feel › Display turns that off.</li>
+        <li>Sign-in details can be removed at any time (Settings › Game information › Sign-ins).</li>
+        <li>Settings › System › Storage clears what UFE can download again and pictures no game uses. Removing a system there also removes its pictures and videos. Deleting the data folder removes them all.</li>
+      </ul>
+      <h2>7. Troubleshooting files and problem reports</h2>
+      <p>Settings › System › Troubleshooting can write a zip file with version details and UFE's logs, and Settings › System › Report a problem writes one such zip file with your own words added. Each is created on your computer only when you ask, saved to a place you choose, and <strong>never sent by UFE</strong>: it goes nowhere unless you send it yourself, for example by e-mail to theultimatefrontend@gmail.com. A problem report holds no passwords, keys, sign-ins, e-mail addresses or your library, and your Windows user folder is replaced by <code>%USERPROFILE%</code>, but <strong>game names and other file paths stay visible</strong>: look at the file before you share it.</p>
+      <h2>8. Removing your data</h2>
+      <ol>
+        <li>Uninstall UFE (Windows Settings › Apps › Installed apps, or Apps &amp; features on Windows 10, then Ultimate Front End › Uninstall). It asks whether to remove your library, settings and saved sign-ins as well. If you choose Yes, it removes them, also the entries in Windows Credential Manager and the RetroAchievements sign-in UFE wrote into PCSX2 and PPSSPP, and keeps only the emulators UFE downloaded, with the saves in them. If you choose No, it removes the program only.</li>
+        <li>To remove what is left yourself, delete the folder <code>%LOCALAPPDATA%\UltimateFrontEnd</code>. This removes your library, settings, pictures, logs and the emulators UFE downloaded into it (emulators you placed in another folder stay there). <strong>Many emulators keep saves and memory cards in their own folder, so copy the ones you want to keep out of the <code>emulators</code> folder first.</strong> Your game files are not in it, unless you put them there. Prepared shaders are in <code>%LOCALAPPDATA%\librashader</code>, which you can delete too.</li>
+        <li>If you chose No, also remove the entries whose names start with <code>UltimateFrontEnd/</code> in Windows Credential Manager (Windows Credentials). "Sign out of everything" under Settings › Game information › Sign-ins does the same while UFE is installed.</li>
+      </ol>
+      <p>Files UFE put into emulators (section 5), sign-in details written into PCSX2 or PPSSPP (if you chose No, or the emulator was running) and the entries in Lossless Scaling's settings stay in those programs. Going back to Default and signing out in UFE before uninstalling removes UFE's own lines; otherwise remove them in those programs.</p>
+      <h2>9. Children</h2>
+      <p>UFE does not knowingly collect information from anyone, including children, because it collects no personal information at all. Some third-party services UFE can connect to have their own age requirements.</p>
+      <h2>10. Changes to this policy</h2>
+      <p>When a new version of UFE changes what it keeps or sends, this policy is updated with it, and the "Last updated" date above shows when it last changed.</p>
+      <h2>11. Contact</h2>
+      <p>Questions about this policy, or a problem report: write to theultimatefrontend@gmail.com. If you do, we receive your e-mail address and what you choose to send. UFE itself never sends anything there.</p>
+    </div>
+  </main>
+  <!--FOOT-->
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot">
+        <div class="foot__brand">
+          <img src="brand/ufe-logo-colour-on-dark.svg" width="126" height="82" alt="UFE">
+          <p class="free">Free. Always and forever.</p>
+          <p>Ultimate Front End: one gamer building the front end he wanted, and sharing it.</p>
+        </div>
+        <nav aria-label="Product">
+          <h2>Product</h2>
+          <ul>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="download.html">Download</a></li>
+            <li><a href="android.html">Android</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Project">
+          <h2>Project</h2>
+          <ul>
+            <li><a href="https://github.com/UltimateFrontEnd" rel="noopener"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-github"/></svg>GitHub</a></li>
+            <li><a href="https://ko-fi.com/ultimatefrontend" rel="noopener"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-cup"/></svg>Ko-fi</a></li>
+            <li><a href="mailto:theultimatefrontend@gmail.com"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#i-mail"/></svg>theultimatefrontend@gmail.com</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Legal">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="terms.html">Terms of Use</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="foot__end">
+        <p>&copy; 2026 Ultimate Front End.</p>
+        <p>Not affiliated with any console maker, store or emulator project. All trademarks belong to their owners.</p>
+      </div>
+    </div>
+  </footer>
+  <!--/FOOT-->
+</body>
+</html>
